@@ -1,0 +1,32 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "A2A Server",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "agent_mesh.server",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "A2A Client",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "agent_mesh.client",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Filesystem MCP Server",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "npx.cmd -y @modelcontextprotocol/server-filesystem --transport streamable-http \"${workspaceFolder}\\workspace\\projects\\story-01\\assets\"",
+      "env": {
+        "HOST": "127.0.0.1",
+        "PORT": "8000"
+      },
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
