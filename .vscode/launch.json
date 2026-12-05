@@ -10,10 +10,15 @@
       "cwd": "${workspaceFolder}"
     },
     {
-      "name": "A2A Client",
+      "name": "Agent Mesh CLI",
       "type": "debugpy",
       "request": "launch",
-      "module": "agent_mesh.client",
+      "module": "agent_mesh.cli",
+      "args": [
+        "invoke",
+        "director",
+        "Develop a science-fiction story concept."
+      ],
       "console": "integratedTerminal",
       "cwd": "${workspaceFolder}"
     },
